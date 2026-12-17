@@ -4,8 +4,7 @@ data "aws_iam_policy_document" "pipeline_permission_boundary" {
     effect = "Allow"
     actions = [
       "s3:GetObject",
-      "s3:PutObject",
-      "s3:DeleteObject"
+      "s3:PutObject"
     ]
     resources = [
       "arn:aws:s3:::${var.artifact_bucket_name}/releases/*"
