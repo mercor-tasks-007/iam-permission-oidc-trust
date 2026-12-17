@@ -43,3 +43,9 @@ variable "enable_auto_remediation" {
   type        = bool
   default     = false
 }
+
+variable "enable_remediation" {
+  type        = bool
+  description = "Toggle AWS Config remediation resources"
+  default     = false
+}
