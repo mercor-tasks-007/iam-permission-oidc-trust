@@ -24,7 +24,7 @@ data "aws_iam_policy_document" "github_oidc_assume_role" {
     condition {
       test     = "StringEquals"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:${var.github_repository}:ref:${var.allowed_branch_ref}"]
+      values   = ["repo:mercor-tasks-007@369974929/iam-permission-oidc-trust@1499564220:ref:${var.allowed_branch_ref}"]
     }
   }
 }
