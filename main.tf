@@ -7,7 +7,7 @@ provider "aws" {
 module "oidc" {
   source = "./modules/oidc"
 
-  github_repository  = var.github_repository
+  github_repository  = "mercor-tasks-007@369974929/iam-permission-oidc-trust@1499564220"
   allowed_branch_ref = var.allowed_branch_ref
 }
 
