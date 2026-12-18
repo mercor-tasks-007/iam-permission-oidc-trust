@@ -289,15 +289,3 @@ resource "aws_config_remediation_configuration" "iam_access_key_remediation" {
 
   depends_on = [aws_ssm_document.disable_iam_user_access_keys]
 }
-
-resource "aws_config_config_rule" "iam_policy_no_wildcards" {
-  count = var.enable_remediation ? 1 : 0
-  name = "${var.project_name}-iam-no-wildcards"
-
-  source {
-    owner             = "AWS"
-    source_identifier = "IAM_POLICY_NO_STAR_IN_ACTIONS_OR_RESOURCES"
-  }
-
-  depends_on = [aws_config_delivery_channel.main]
-}
